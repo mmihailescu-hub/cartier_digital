@@ -1,0 +1,15 @@
+# Fișiere de sistem (Windows & macOS)
+
+.DS_Store Thumbs.db desktop.ini
+
+# Fișiere temporare și de backup
+
+\*.log \*.tmp \*.bak \*\~
+
+# Configurații medii de dezvoltare (IDE / Editoare)
+
+.vscode/ .idea/ \*.sublime-project \*.sublime-workspace
+
+# Medii și pachete locale (în cazul în care adaugi utilitare pe viitor)
+
+node_modules/ .env
